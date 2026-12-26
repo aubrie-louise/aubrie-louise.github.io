@@ -6,8 +6,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="lang.js" defer></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/lang.js" defer></script>
   <title data-i18n="title.projects">Projects | Aubrie Louise Smith</title>
 </head>
 <body>
@@ -25,46 +25,47 @@
 </header>
 <main>
   <section class="hero short">
-    <div class="butterfly b1" aria-hidden="true"></div>
-    <div class="wrap">
-      <div>
-        <div>
-          <h1 data-i18n="projects.h1">Projects</h1>
-          <p class="lede" data-i18n="projects.lede">A few things I’ve built so far.</p>
+    <section class="band sage">
+      <div class="wrap">
+        <article class="project">
+          <div class="shot" data-i18n="proj.shot">Screenshot or photo</div>
+          <div>
+            <h2><a href="project-1.html" data-i18n="proj1.name">Project one</a></h2>
+            <p class="built-with" data-i18n="proj1.built">Built with: (languages and tools)</p>
+            <p data-i18n="proj1.desc">Write two or three sentences here.</p>
+            <p class="links"><a href="#" data-i18n="proj.code">View the code</a><a href="#" data-i18n="proj.live">See it live</a></p>
+          </div>
+        </article>
       </div>
-    </div>
-    </div>
-  </section>
-  <section class="band sage">
-    <div class="wrap">
-      <article class="project ">
-        <!-- To add an image: save it in assets/, then replace this div with
-              <div class="shot"><img src="assets/your-image.png" alt="Describe the screenshot"></div> -->
-        <div class="shot" data-i18n="proj1.shot">Screenshot or photo</div>
-        <div>
-          <h2 data-i18n="proj.one">Dominion Seaside</h2>
-          <p class="built-with" data-i18n="proj1.built">Built with: Java, JavaFX</p>
-          <p data-i18n="proj1.desc">
-            An application to play the deck building game Dominion built in the second semester of my Computer Science degree.
-          </p>
-          <p class="links"><a href="#" data-i18n="proj.code">View the code</a><a href="#" data-i18n="proj.live">See it live</a></p>
-        </div>
-      </article>
-    </div>
-  </section>
-  <section class="band ">
-    <div class="wrap">
-      <article class="project flip">
-        <div class="shot" data-i18n="proj2.shot">Screenshot or photo</div>
-        <!-- To add an image: save it in assets/ and replace the text above with <img src="assets/your-image.png" alt="Describe the screenshot"> -->
-        <div>
-          <h2 data-i18n="proj.two">Project two</h2>
-          <p class="built-with" data-i18n="proj2.built">Built with: (languages and tools)</p>
-          <p data-i18n="proj.desc">Write two or three sentences here: what the project does, who it’s for, and what you learned.</p>
-          <p class="links"><a href="#" data-i18n="proj2.code">View the code</a><a href="#" data-i18n="proj.live">See it live</a></p>
-        </div>
-      </article>
-    </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <article class="project flip">
+          <div class="shot" data-i18n="proj.shot">Screenshot or photo</div>
+          <div>
+            <h2><a href="project-2.html" data-i18n="proj2.name">Project two</a></h2>
+            <p class="built-with" data-i18n="proj2.built">Built with: (languages and tools)</p>
+            <p data-i18n="proj2.desc">Write two or three sentences here.</p>
+            <p class="links"><a href="#" data-i18n="proj.code">View the code</a><a href="#" data-i18n="proj.live">See it live</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="band sage">
+      <div class="wrap">
+        <article class="project">
+          <div class="shot" data-i18n="proj.shot">Screenshot or photo</div>
+          <div>
+            <h2><a href="project-3.html" data-i18n="proj3.name">Project three</a></h2>
+            <p class="built-with" data-i18n="proj3.built">Built with: (languages and tools)</p>
+            <p data-i18n="proj3.desc">Write two or three sentences here.</p>
+            <p class="links"><a href="#" data-i18n="proj.code">View the code</a><a href="#" data-i18n="proj.live">See it live</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
   </section>
 </main>
 <footer class="footer">
