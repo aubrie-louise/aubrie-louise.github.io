@@ -77,7 +77,9 @@ const T = {
     "proj2.name": "AlumnIUT",
     "proj2.built": "Built with: PHP, HTML, CSS, JavaScript, PostgreSQL",
     "proj2.desc": "A website for communication between the alumni and staff of IUT Montpellier-Sète",
-    "proj2.overview": "Write a longer description here: what the project is, why you made it, and who it’s for.",
+    "proj2.overview.context": "This is a website built for the communication between the staff members and the alumni of IUT Montpellier-Sète.  The goal is to allow department representatives and PREA (Pôle Relations Entreprises et Alternance) members to have a list of alumni and to be able to post events for them (such as Round Tables, a need for an extra jury member, etc...). The alumni are able to create an account and then post job or internship offers that they know of, that will then be transmitted to the current students by the staff.",
+    "proj2.overview.orga": "It is currently an ongoing project that will finish mid-January 2027, and is thus my third semester project. To build it, me and my team of 6 people are following the SCRUM methodology (as per our instructions from the faculty), and are working in sprints. The project is mainly built in PHP, with some elements of JavaScript, though that was only permitted for visual effects, not for logic, with a PostgreSQL database. We used an MVC architecture and progressively applied SOLID principles as design patterns as we learned them.",
+    "proj2.overview.contribution": "Personally, I was mainly involved in database work, the setup of the permission system and some frontend design. I also contributed to the implementation of the multifactor authorization system as well as the filter system.",
     "proj2.learned": "Write what you learned here: what was hard, what you’re proud of, and what you’d do differently.",
 
     "proj3.name": "Project three",
