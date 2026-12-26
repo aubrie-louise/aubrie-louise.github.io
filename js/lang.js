@@ -18,14 +18,13 @@ const T = {
     "nav.cv": "Download my CV",
     "lang.label": "Switch to French",
     "footer.email": "Email",
-    "photo": "Your photo goes here",
 
     "title.home": "Aubrie Louise Smith | Portfolio",
     "title.about": "About me | Aubrie Louise Smith",
     "title.projects": "Projects | Aubrie Louise Smith",
 
     /* Home */
-    "home.h1": "Hello, I’m Aubrie Louise Smith.",
+    "home.h1": "Hey, I’m Aubrie!",
     "home.lede": "I’m a web and software development student, an American who grew up in France. I build things for the web, make things with yarn and thread, and read more than is strictly reasonable.",
     "home.btn.about": "More about me",
     "home.btn.projects": "See my projects",
@@ -65,14 +64,14 @@ const T = {
     "proj.code": "View the code",
     "proj.live": "See it live",
 
-    "proj1.name": "Project one",
-    "proj1.built": "Built with: (languages and tools)",
-    "proj1.desc": "Write two or three sentences here: what the project does and who it’s for.",
+    "proj1.name": "Dominion",
+    "proj1.built": "Built with: Java, JavaFX",
+    "proj1.desc": "An application to play the deck building game Dominion.",
     "proj1.overview": "Write a longer description here: what the project is, why you made it, and who it’s for.",
     "proj1.learned": "Write what you learned here: what was hard, what you’re proud of, and what you’d do differently.",
 
-    "proj2.name": "Project two",
-    "proj2.built": "Built with: (languages and tools)",
+    "proj2.name": "AlumnIUT",
+    "proj2.built": "Built with: PHP, HTML, CSS, JavaScript, PostgreSQL",
     "proj2.desc": "Write two or three sentences here: what the project does and who it’s for.",
     "proj2.overview": "Write a longer description here: what the project is, why you made it, and who it’s for.",
     "proj2.learned": "Write what you learned here: what was hard, what you’re proud of, and what you’d do differently.",
@@ -96,7 +95,6 @@ const T = {
     "nav.cv": "Télécharger mon CV",
     "lang.label": "Passer à l’anglais",
     "footer.email": "E-mail",
-    "photo": "Ta photo ira ici",
 
     "title.home": "Aubrie Louise Smith | Portfolio",
     "title.about": "À propos de moi | Aubrie Louise Smith",
