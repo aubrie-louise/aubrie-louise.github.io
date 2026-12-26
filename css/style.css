@@ -86,19 +86,52 @@ p { margin: 0 0 1.1rem; }
 .btn.ghost { background: transparent; color: var(--sage-deep); }
 .btn.ghost:hover { background: var(--sage-tint); }
 
-/* Photo in an arch, replace the inside with <img> */
+/* Photo in a picture frame */
 .arch {
-  width: min(100%, 21rem); margin-left: auto;
+  position: relative;
+  width: min(100%, 21rem);
+  margin-left: auto;
   aspect-ratio: 4 / 5;
-  border-radius: 999px 999px 1.5rem 1.5rem;
-  background: #f1e6da;
-  box-shadow: .9rem .9rem 0 var(--blush);
-  overflow: hidden;
-  display: grid; place-items: center;
-  text-align: center; padding: 1rem;
-  color: var(--ink-soft); font-style: italic;
+  padding: .9rem;                      /* the cream mat around the photo */
+  background: #fffaf0;
+  border: 1px solid rgba(111, 138, 104, .35);
+  border-radius: .6rem;
+  box-shadow: 0 .6rem 1.6rem rgba(58, 49, 40, .18);
+  transform: rotate(2deg);
+  text-align: center;
+  color: var(--ink-soft);
+  font-style: italic;
 }
-.arch img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.arch img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;         /* keeps your face in frame */
+  border-radius: .25rem;
+}
+/* strip of washi tape at the top */
+.arch::before {
+  content: "";
+  position: absolute;
+  top: -.9rem;
+  left: 50%;
+  width: 6.5rem;
+  height: 1.8rem;
+  transform: translateX(-50%) rotate(-3deg);
+  background: repeating-linear-gradient(45deg, rgba(240, 213, 140, .85) 0 .5rem, rgba(255, 240, 190, .85) .5rem 1rem);
+  box-shadow: 0 1px 3px rgba(58, 49, 40, .2);
+}
+/* little flower sticker on the corner */
+.arch::after {
+  content: "";
+  position: absolute;
+  right: -1.1rem;
+  bottom: -1.1rem;
+  width: 3.2rem;
+  height: 3.2rem;
+  background: var(--flower) center / contain no-repeat;
+}
 
 /* Butterflies drift slowly */
 .butterfly { position: absolute; width: 3.6rem; height: 3rem; background: center / contain no-repeat; pointer-events: none; z-index: 1; animation: drift 12s ease-in-out infinite alternate; }
