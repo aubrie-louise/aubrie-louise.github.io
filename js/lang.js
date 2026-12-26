@@ -71,8 +71,8 @@ const T = {
     "dominion.link": "Seaside expansion",
     "proj1.overview.context.2": ", built in the second semester of my computer science degree. It was done in pairs, and thus my partner and I were able to learn the basics of Git.",
     "proj1.overview.phases": "The project was done in 2 phases: the first one was fully backend where we were given an interface that was already done, and we had to implement all of the game logic and the individual functionalities of the cards. The second phase was much more GUI focused where we were given the game logic and tasked with making a user interface in Javafx that is ergonomic and easy to use.",
-    "proj1.overview.contribution": "In terms of personal contribution, for the first phase I did roughly half of the cards and implemented most of the functionalities needed to make them work correctly (such as things relating to actions, coins or buys). For the second phase, I did part of the layout and multiple hide/see features, such as being able to see the cards on the island mat when it's not empty if desired.",
-    "proj1.learned": "Write what you learned here: what was hard, what you’re proud of, and what you’d do differently.",
+    "proj1.overview.contribution": "In terms of personal contribution, for the first phase I did roughly half of the cards and implemented most of the functionalities needed to make them work correctly (such as things relating to actions, coins or buys). For the second phase, I did part of the layout and multiple hide/see features, such as being able to see the cards on the Native Village mat when it's not empty if desired.",
+    "proj1.learned": "This was my first big project, and I learned so much through it! As I mentioned earlier, it being a group project allowed for me to get more comfortable with the basics of using Git, and coding with another person in general. In both phases of the project, we had different parts of the code provided for us, meaning I was able to get experience building off of someone else's code, understanding it, and working with objects that were already there.",
 
     "proj2.name": "AlumnIUT",
     "proj2.built": "Built with: PHP, HTML, CSS, JavaScript, PostgreSQL",
@@ -105,7 +105,7 @@ const T = {
     "title.projects": "Projets | Aubrie Louise Smith",
 
     /* Accueil */
-    "home.h1": "Bonjour, je suis Aubrie Louise Smith.",
+    "home.h1": "Salut, je suis Aubrie!",
     "home.lede": "Je suis étudiante en développement web et logiciel, une Américaine qui a grandi en France. Je crée des choses pour le web, je fabrique des choses avec de la laine et du fil, et je lis plus que ce qui est raisonnable.",
     "home.btn.about": "En savoir plus sur moi",
     "home.btn.projects": "Voir mes projets",
@@ -152,7 +152,7 @@ const T = {
     "proj1.learned": "Écrivez ici ce que vous avez appris : ce qui était difficile, ce dont vous êtes fière et ce que vous feriez autrement.",
 
     "proj2.name": "AlumnIUT",
-    "proj2.built": "Technologies : (langages et outils)",
+    "proj2.built": "Technologies : PHP, HTML, CSS, JavaScript, PostgreSQL",
     "proj2.desc": "Écrivez ici deux ou trois phrases : ce que fait le projet et pour qui il est fait.",
     "proj2.overview": "Écrivez ici une description plus longue : ce qu’est le projet, pourquoi vous l’avez fait et pour qui il est fait.",
     "proj2.learned": "Écrivez ici ce que vous avez appris : ce qui était difficile, ce dont vous êtes fière et ce que vous feriez autrement.",
