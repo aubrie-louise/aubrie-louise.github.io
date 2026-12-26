@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/lang.js" defer></script>
+  <!-- Change this title by hand when you rename the project -->
+  <title>Project 2 | Aubrie Louise Smith</title>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Aubrie Smith</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html" data-i18n="nav.home">Home</a>
+      <a href="../about.html" data-i18n="nav.about">About me</a>
+      <a href="../projects.html" aria-current="page" data-i18n="nav.projects">Projects</a>
+      <a class="cv" href="../assets/Aubrie-Smith-CV.pdf" download data-i18n="nav.cv">Download my CV</a>
+      <button type="button" class="lang" id="lang-toggle" aria-label="Switch to French" lang="fr">FR</button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero short">
+      <div class="butterfly b1" aria-hidden="true"></div>
+      <div class="wrap">
+        <div>
+          <a class="back" href="projects.html" data-i18n="pj.back">← Back to projects</a>
+          <h1 data-i18n="proj1.name">Project 1</h1>
+          <p class="lede built-with" data-i18n="proj1.built">Built with: (languages and tools)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band sage">
+      <div class="wrap">
+        <h2 data-i18n="pj.gallery.h2">Photos and screenshots</h2>
+        <!-- To add an image: save it in assets/, then replace a div below with
+             <div class="shot"><img src="assets/your-image.png" alt="Describe the screenshot"></div>
+             Add or remove shot divs freely. -->
+        <div class="gallery">
+          <div class="shot" data-i18n="proj.shot">Screenshot or photo</div>
+          <div class="shot" data-i18n="proj.shot">Screenshot or photo</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap prose">
+        <h2 data-i18n="pj.overview.h2">About this project</h2>
+        <p data-i18n="proj1.overview">Write a longer description here: what the project is, why you made it, and who it’s for.</p>
+      </div>
+    </section>
+
+    <section class="band blush">
+      <div class="wrap prose">
+        <h2 data-i18n="pj.learned.h2">What I learned</h2>
+        <p data-i18n="proj1.learned">Write what you learned here: what was hard, what you’re proud of, and what you’d do differently.</p>
+        <p class="links"><a href="#" data-i18n="proj.code">View the code</a><a href="#" data-i18n="proj.live">See it live</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <!-- Replace these with your real links -->
+      <a href="mailto:you@example.com" data-i18n="footer.email">Email</a>
+      <a href="https://github.com/your-username">GitHub</a>
+      <a href="https://www.linkedin.com/in/your-name">LinkedIn</a>
+    </div>
+  </footer>
+</body>
+</html>
