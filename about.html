@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="lang.js" defer></script>
+  <title data-i18n="title.about">About me | Aubrie Louise Smith</title>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Aubrie Smith</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="about.html" aria-current="page" data-i18n="nav.about">About me</a>
+      <a href="projects.html" data-i18n="nav.projects">Projects</a>
+      <a class="cv" href="assets/Aubrie-Smith-CV.pdf" download data-i18n="nav.cv">Download my CV</a>
+      <button type="button" class="lang" id="lang-toggle" aria-label="Switch to French" lang="fr">FR</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero short">
+    <div class="butterfly b1" aria-hidden="true"></div>
+    <div class="wrap">
+      <div>
+        <h1 data-i18n="about.h1">About me</h1>
+        <p class="lede" data-i18n="about.lede">Hello, I’m Aubrie. I’m an American who grew up in France, which means I think in two languages and feel at home in both. I’m studying web and software development, and I like building things that are clear, careful and a little bit warm.</p>
+      </div>
+      <!-- Photo: save it as assets/photo.jpg, then replace this whole line with
+           <div class="arch"><img src="assets/photo.jpg" alt="Aubrie smiling"></div> -->
+      <div class="arch" data-i18n="photo">Your photo goes here</div>
+    </div>
+  </section>
+
+  <section class="band sage">
+    <div class="wrap prose">
+      <h2 data-i18n="about.make.h2">Making things</h2>
+      <p data-i18n="about.make.p">Outside of code, I love what I call structured creativity: crochet, knitting, sewing and drawing from a model. I like crafts where a pattern gives you a path and your own hands decide how it turns out. Right now I’m learning embroidery, which is teaching me patience all over again.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2 data-i18n="about.books.h2">Between the lines</h2>
+      <p class="prose" data-i18n="about.books.intro">Reading is where the cozy comes from. Some of my favorites:</p>
+      <ul class="books">
+        <li data-i18n="about.book1">Six of Crows and Crooked Kingdom</li>
+        <li data-i18n="about.book2">The Hunger Games</li>
+        <li data-i18n="about.book3">Me Before You</li>
+        <li data-i18n="about.book4">The Book Thief</li>
+        <li data-i18n="about.book5">The Bible</li>
+      </ul>
+      <p class="prose" data-i18n="about.books.outro">You’ll usually find me with a book and a mug of hot chocolate or hot apple cider. I still haven’t decided which one wins.</p>
+    </div>
+  </section>
+
+  <section class="band blush">
+    <div class="wrap prose">
+      <h2 data-i18n="about.lang.h2">In two languages</h2>
+      <p data-i18n="about.lang.p">I’m fluent in English and French, and I serve as an interpreter for my church. Moving ideas from one language to another has taught me to listen closely and explain things plainly, and I bring both habits to my work as a developer.</p>
+      <p><a class="btn" href="assets/Aubrie-Smith-CV.pdf" download data-i18n="nav.cv">Download my CV</a></p>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <!-- Replace these with your real links -->
+    <a href="mailto:you@example.com" data-i18n="footer.email">Email</a>
+    <a href="https://github.com/your-username">GitHub</a>
+    <a href="https://www.linkedin.com/in/your-name">LinkedIn</a>
+  </div>
+</footer>
+</body>
+</html>

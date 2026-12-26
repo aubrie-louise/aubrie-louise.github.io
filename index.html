@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="lang.js" defer></script>
+  <title data-i18n="title.home">Aubrie Louise Smith | Portfolio</title>
+  <meta name="description" content="Portfolio of Aubrie Louise Smith, web and software development student.">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Aubrie Smith</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
+      <a href="about.html" data-i18n="nav.about">About me</a>
+      <a href="projects.html" data-i18n="nav.projects">Projects</a>
+      <a class="cv" href="assets/Aubrie-Smith-CV.pdf" download data-i18n="nav.cv">Download my CV</a>
+      <button type="button" class="lang" id="lang-toggle" aria-label="Switch to French" lang="fr">FR</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="butterfly b1" aria-hidden="true"></div>
+    <div class="butterfly b2" aria-hidden="true"></div>
+    <div class="wrap">
+      <div>
+        <h1 data-i18n="home.h1">Hello, I’m Aubrie Louise Smith.</h1>
+        <p class="lede" data-i18n="home.lede">I’m a web and software development student, an American who grew up in France. I build things for the web, make things with yarn and thread, and read more than is strictly reasonable.</p>
+        <div class="actions">
+          <a class="btn" href="about.html" data-i18n="home.btn.about">More about me</a>
+          <a class="btn ghost" href="projects.html" data-i18n="home.btn.projects">See my projects</a>
+        </div>
+      </div>
+      <!-- Photo: save it as assets/photo.jpg, then replace this whole line with
+           <div class="arch"><img src="assets/photo.jpg" alt="Aubrie smiling"></div> -->
+      <div class="arch" data-i18n="photo">Your photo goes here</div>
+    </div>
+    <a class="scroll-cue" href="#more" data-i18n="home.scroll">Keep scrolling</a>
+  </section>
+
+  <section class="band sage" id="more">
+    <div class="wrap">
+      <h2 data-i18n="home.what.h2">A little of what I do</h2>
+      <div class="trio">
+        <div>
+          <h3 data-i18n="home.t1.h">I build for the web</h3>
+          <p data-i18n="home.t1.p">I’m studying web and software development, and I like websites that are clear, tidy and kind to the person using them.</p>
+        </div>
+        <div>
+          <h3 data-i18n="home.t2.h">I make with my hands</h3>
+          <p data-i18n="home.t2.p">Crochet, knitting, sewing, drawing from a model, and now embroidery. I love crafts where a pattern gives you a path and your hands decide the rest.</p>
+        </div>
+        <div>
+          <h3 data-i18n="home.t3.h">I speak two languages</h3>
+          <p data-i18n="home.t3.p">I’m fluent in English and French, and I interpret between them at my church. It taught me to listen closely and explain things plainly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap prose">
+      <h2 data-i18n="home.in.h2">Come on in</h2>
+      <p data-i18n="home.in.p">Grab a hot chocolate or a mug of apple cider (I still can’t pick a favorite) and take a look around.</p>
+      <p><a class="btn" href="projects.html" data-i18n="home.in.btn">Browse my projects</a> <a href="assets/Aubrie-Smith-CV.pdf" download style="margin-left:1rem" data-i18n="home.in.cv">or download my CV</a></p>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <!-- Replace these with your real links -->
+    <a href="mailto:you@example.com" data-i18n="footer.email">Email</a>
+    <a href="https://github.com/your-username">GitHub</a>
+    <a href="https://www.linkedin.com/in/your-name">LinkedIn</a>
+  </div>
+</footer>
+</body>
+</html>
