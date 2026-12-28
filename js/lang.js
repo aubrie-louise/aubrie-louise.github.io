@@ -270,6 +270,10 @@ function applyLang(lang) {
     btn.setAttribute("aria-label", T[lang]["lang.label"]);
     btn.setAttribute("lang", lang === "en" ? "fr" : "en");
   }
+  /* CV: link to the French or English version */
+  document.querySelectorAll('a[href*="Aubrie-Smith-CV"]').forEach(function (a) {
+    a.setAttribute("href", a.getAttribute("href").replace(/Aubrie-Smith-CV(-fr)?\.pdf/, lang === "fr" ? "Aubrie-Smith-CV-fr.pdf" : "Aubrie-Smith-CV.pdf"));
+  });
 }
 
 document.addEventListener("DOMContentLoaded", function () {
