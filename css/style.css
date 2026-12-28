@@ -167,6 +167,46 @@ p { margin: 0 0 1.1rem; }
 .back { display: inline-block; margin-bottom: 1.25rem; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem; margin-top: 1rem; }
 
+/* Contact page */
+.contact-hero { display: block; padding: 4rem 0 13rem; text-align: center; overflow: hidden; }
+.contact-hero .wrap { display: block; }
+.contact-hero .lede { margin-left: auto; margin-right: auto; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 2.25rem; max-width: 58rem; margin: 3rem auto 0; text-align: left; }
+.card { position: relative; display: block; padding: 1.9rem 1.5rem 1.4rem; background: #fffaf0; border: 1px solid rgba(111, 138, 104, .35); border-radius: .6rem; box-shadow: 0 .5rem 1.3rem rgba(58, 49, 40, .15); color: var(--ink); text-decoration: none; transform: rotate(var(--tilt, -1.5deg)); transition: transform .25s ease; }
+.card:nth-child(2) { --tilt: 1.2deg; }
+.card:nth-child(3) { --tilt: -.8deg; }
+.card:hover, .card:focus-visible { transform: rotate(0) translateY(-.3rem); }
+.card::before { content: ""; position: absolute; top: -.7rem; left: 50%; width: 5rem; height: 1.4rem; transform: translateX(-50%) rotate(-3deg); background: rgba(236, 192, 188, .85); }
+.card:nth-child(2)::before { background: rgba(185, 166, 207, .8); }
+.card:nth-child(3)::before { background: rgba(240, 213, 140, .85); }
+.card-h { display: block; font-family: var(--head); font-size: 1.6rem; margin-bottom: .25rem; }
+.card-v { display: block; overflow-wrap: anywhere; color: var(--ink-soft); }
+.card-go { display: block; margin-top: 1rem; color: var(--sage-deep); font-style: italic; }
+.flowerbed { position: absolute; left: 0; right: 0; bottom: 0; height: 11rem; pointer-events: none;
+  background-image: var(--sprig), var(--sprig), var(--sprig), var(--sprig), var(--sprig);
+  background-repeat: no-repeat;
+  background-position: 3% bottom, 22% bottom, 48% bottom, 73% bottom, 94% bottom;
+  background-size: 5rem 7.3rem, 7rem 10.2rem, 4.5rem 6.5rem, 6rem 8.7rem, 5rem 7.3rem; }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+
+/* Yarn timeline */
+.yarn { position: relative; margin-top: 2rem; background: url("../assets/yarn.svg") center top / 5rem 20rem repeat-y; }
+.stop { display: grid; grid-template-columns: 1fr 6rem 1fr; align-items: center; min-height: 9rem; padding: 1.2rem 0; }
+.stop .when { text-align: right; padding-right: 1rem; font-family: var(--head); font-style: italic; font-size: 1.3rem; color: var(--sage-deep); }
+.stop .node { width: 2.2rem; height: 2.2rem; margin: 0 auto; }
+.stop .what { padding-left: 1rem; }
+.stop .what p { margin: 0; }
+.stop.flip .when { order: 3; text-align: left; padding: 0 0 0 1rem; }
+.stop.flip .node { order: 2; }
+.stop.flip .what { order: 1; text-align: right; padding: 0 1rem 0 0; }
+
+@media (max-width: 52rem) {
+  .yarn { background-position: left top; background-size: 3.5rem 14rem; }
+  .stop, .stop.flip { display: block; padding-left: 4.5rem; min-height: 7rem; }
+  .stop .when, .stop.flip .when, .stop .what, .stop.flip .what { text-align: left; padding: 0; }
+  .stop .node { display: none; }
+}
+
 @media (max-width: 52rem) {
   .hero { min-height: 0; padding: 2.5rem 0 4.5rem; }
   .hero .wrap, .project { grid-template-columns: 1fr; gap: 2rem; }
