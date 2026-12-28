@@ -60,6 +60,9 @@ const T = {
     "about.books.outro": "You’ll usually find me with a book and a mug of hot chocolate or hot apple cider. I still haven’t decided which one wins.",
     "about.lang.h2": "In two languages",
     "about.lang.p": "I’m fluent in English and French, and I serve as an interpreter for my church. Moving ideas from one language to another has taught me to listen closely and explain things plainly, and I bring both habits to my work as a developer.",
+    "about.next.h2": "After the BUT",
+    "about.next.p1": "After the BUT, I’d like to continue my studies at an engineering school (école d’ingénieur) to deepen my technical skills and open more doors. I’m still weighing my options, but I know I want to stay in software or web development.",
+    "about.next.p2": "I’m drawn to work that is structured but leaves room for creativity, the same thing I love about crochet and embroidery: a clear pattern, and your own choices in how it comes together. Further down the road, I’d like to explore working in the United States, since I’m American and grew up in France, or traveling while working remotely. Wherever I end up, I want a job where I can keep learning and building things that are clear, careful and a little bit warm.",
 
     /* Projects */
     "projects.h1": "Projects",
@@ -177,6 +180,9 @@ const T = {
     "about.books.outro": "Vous me trouverez souvent avec un livre et une tasse de chocolat chaud ou de jus de pomme chaud. Je n’ai toujours pas décidé lequel gagne.",
     "about.lang.h2": "En deux langues",
     "about.lang.p": "Je parle couramment l’anglais et le français, et je suis interprète pour mon église. Faire passer des idées d’une langue à l’autre m’a appris à écouter attentivement et à expliquer simplement, et j’applique ces deux habitudes à mon travail de développeuse.",
+    "about.next.h2": "Après le BUT",
+    "about.next.p1": "Après le BUT, j’aimerais poursuivre mes études en école d’ingénieur afin d’approfondir mes compétences techniques et de m’ouvrir davantage de portes. Je compare encore mes options, mais je sais que je veux rester dans le développement logiciel ou web.",
+    "about.next.p2": "Je suis attirée par un travail à la fois structuré et laissant une place à la créativité, comme ce que j’aime dans le crochet et la broderie : un patron clair, et des choix personnels dans la façon de le réaliser. Plus tard, j’aimerais explorer la possibilité de travailler aux États-Unis, puisque je suis américaine et que j’ai grandi en France, ou de voyager tout en travaillant à distance. Où que j’aille, je souhaite un métier où je pourrai continuer à apprendre et à créer des choses claires, soignées et un peu chaleureuses.",
 
     /* Projets */
     "projects.h1": "Projets",
