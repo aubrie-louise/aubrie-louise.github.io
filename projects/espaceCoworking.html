@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/lang.js" defer></script>
   <!-- Change this title by hand when you rename the project -->
-  <title>Project 2 | Aubrie Louise Smith</title>
+  <title>Coworking network | Aubrie Louise Smith</title>
 </head>
 <body>
 <header class="topbar">
@@ -30,8 +30,8 @@
       <div class="wrap">
         <div>
           <a class="back" href="../projects.html" data-i18n="pj.back">← Back to projects</a>
-          <h1 data-i18n="proj3.name">Project 3</h1>
-          <p class="lede built-with" data-i18n="proj3.built">Built with: (languages and tools)</p>
+          <h1 data-i18n="proj3.name">Coworking network</h1>
+          <p class="lede built-with" data-i18n="proj3.built">Built with: Linux, Docker, MySQL</p>
         </div>
       </div>
     </section>
@@ -52,15 +52,16 @@
     <section class="band">
       <div class="wrap prose">
         <h2 data-i18n="pj.overview.h2">About this project</h2>
-        <p data-i18n="proj3.overview">Write a longer description here: what the project is, why you made it, and who it’s for.</p>
+        <p data-i18n="proj3.overview.context">This is the third phase of a networking project that I worked on during the second semester of my computer science degree, as part of a team of four. The project was based around the network of a coworking space, and our task for this deliverable was to implement the solutions we had chosen in the previous phase. We also had to document every step clearly enough for someone else to reproduce it, and include an English overview of each part.</p>
+        <p data-i18n="proj3.overview.desc">We started by installing Ubuntu from a bootable USB drive, and then set up everything we needed through the terminal. For the web server, we installed Docker Engine and used it to run Apache HTTP Server in a container. This first container hosted the static pages on port 80. To handle dynamic pages, we added a second container using the official PHP 8.3 and Apache image, which ran on port 8080. We used Docker volumes to link our local folders to the containers, which meant we could edit the site's files directly from Ubuntu. We also configured the containers to restart automatically, and documented how to customise and secure the Apache configuration, for example by hiding server information and disabling directory listing. Finally, we installed a MySQL server, secured it, configured it to listen on the network, and created a database along with a user who had rights over it.</p>
+        <p data-i18n="proj3.overview.contribution">I was mainly responsible for the database server: I did the research and wrote that section of the report, and I also did all of the English overviews. For the oral defense, I also ran the entire setup on a virtual machine on my own computer. This meant that I had to go through all of the steps, including the ones my teammates had worked on, and understand them.</p>
       </div>
     </section>
 
     <section class="band blush">
       <div class="wrap prose">
         <h2 data-i18n="pj.learned.h2">What I learned</h2>
-        <p data-i18n="proj3.learned">Write what you learned here: what was hard, what you’re proud of, and what you’d do differently.</p>
-        <p class="links"><a href="#" data-i18n="proj.code">View the code</a><a href="#" data-i18n="proj.live">See it live</a></p>
+        <p data-i18n="proj3.learned">Through this project, I deepened my knowledge of Linux and became much more comfortable working in the terminal. I also got familiar with creating virtual machines, and learned how to set up Docker, PHP and a database server. Having to redo the whole installation myself was a good way to make sure I understood how each part worked, and not just my own.</p>
       </div>
     </section>
   </main>
