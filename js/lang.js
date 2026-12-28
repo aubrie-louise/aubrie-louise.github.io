@@ -22,6 +22,9 @@ const T = {
     "title.home": "Aubrie Louise Smith | Portfolio",
     "title.about": "About me | Aubrie Louise Smith",
     "title.projects": "Projects | Aubrie Louise Smith",
+    "title.dominion": "Dominion Seaside | Aubrie Louise Smith",
+    "title.alumniut": "AlumnIUT | Aubrie Louise Smith",
+    "title.coworking": "Coworking Network | Aubrie Louise Smith",
 
     /* Home */
     "home.h1": "Hey, I’m Aubrie!",
@@ -107,6 +110,9 @@ const T = {
     "title.home": "Aubrie Louise Smith | Portfolio",
     "title.about": "À propos de moi | Aubrie Louise Smith",
     "title.projects": "Projets | Aubrie Louise Smith",
+    "title.dominion": "Dominion Seaside | Aubrie Louise Smith",
+    "title.alumniut": "AlumnIUT | Aubrie Louise Smith",
+    "title.coworking": "Réseau Espace Coworking | Aubrie Louise Smith",
 
     /* Accueil */
     "home.h1": "Salut, je suis Aubrie!",
@@ -146,7 +152,6 @@ const T = {
     "projects.h1": "Projets",
     "projects.lede": "Quelques réalisations jusqu’à présent.",
     "proj.shot": "Capture d’écran ou photo",
-    "proj.code": "Voir le code",
     "proj.live": "Voir en ligne",
 
     "proj1.name": "Dominion",
