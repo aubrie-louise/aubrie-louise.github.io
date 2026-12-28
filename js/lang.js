@@ -23,6 +23,7 @@ const T = {
     "title.home": "Aubrie Louise Smith | Portfolio",
     "title.about": "About me | Aubrie Louise Smith",
     "title.projects": "Projects | Aubrie Louise Smith",
+    "title.contact": "Contact | Aubrie Louise Smith",
     "title.dominion": "Dominion Seaside | Aubrie Louise Smith",
     "title.alumniut": "AlumnIUT | Aubrie Louise Smith",
     "title.coworking": "Coworking Network | Aubrie Louise Smith",
@@ -97,10 +98,15 @@ const T = {
     "pj.back": "← Back to projects",
     "pj.gallery.h2": "Photos and screenshots",
     "pj.overview.h2": "About this project",
-    "pj.learned.h2": "What I learned"
+    "pj.learned.h2": "What I learned",
 
     /* Contact*/
-
+    "contact.h1": "Let’s get in touch",
+    "contact.lede": "I’d love to hear from you, whether it’s about an internship, a project, or just a good book recommendation. You can write to me in English or in French.",
+    "contact.email.h": "Email",
+    "contact.email.cta": "Write to me →",
+    "contact.linkedin.cta": "Let’s connect →",
+    "contact.github.cta": "See my code →",
   },
 
   fr: {
@@ -115,6 +121,7 @@ const T = {
     "title.home": "Aubrie Louise Smith | Portfolio",
     "title.about": "À propos de moi | Aubrie Louise Smith",
     "title.projects": "Projets | Aubrie Louise Smith",
+    "title.contact": "Contact | Aubrie Louise Smith",
     "title.dominion": "Dominion Seaside | Aubrie Louise Smith",
     "title.alumniut": "AlumnIUT | Aubrie Louise Smith",
     "title.coworking": "Réseau Espace Coworking | Aubrie Louise Smith",
