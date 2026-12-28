@@ -15,6 +15,7 @@ const T = {
     "nav.home": "Home",
     "nav.about": "About me",
     "nav.projects": "Projects",
+    "nav.contact": "Contact",
     "nav.cv": "Download my CV",
     "lang.label": "Switch to French",
     "footer.email": "Email",
@@ -97,12 +98,16 @@ const T = {
     "pj.gallery.h2": "Photos and screenshots",
     "pj.overview.h2": "About this project",
     "pj.learned.h2": "What I learned"
+
+    /* Contact*/
+
   },
 
   fr: {
     "nav.home": "Accueil",
     "nav.about": "À propos de moi",
     "nav.projects": "Projets",
+    "nav.contact": "Me contacter",
     "nav.cv": "Télécharger mon CV",
     "lang.label": "Passer à l’anglais",
     "footer.email": "E-mail",
@@ -184,6 +189,8 @@ const T = {
     "pj.gallery.h2": "Photos et captures d’écran",
     "pj.overview.h2": "À propos de ce projet",
     "pj.learned.h2": "Ce que j’ai appris"
+
+    /*Contacter*/
   }
 };
 
